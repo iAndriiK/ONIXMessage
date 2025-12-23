@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ONIXMessage\\": "integration/",
+      "ONIXMessage\\Export\\": "integration/export",
+      "ONIXMessage\\Export\\ExportFactory\\": "integration/export/exportFactory"
+    }
+  },
+  "config": {
+    "lock": false
+  }
+}
